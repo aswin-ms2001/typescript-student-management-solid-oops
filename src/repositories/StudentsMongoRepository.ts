@@ -21,7 +21,7 @@ export class StudentMongoRepository implements IStudentRepository{
     };
 
     async delete(id: string): Promise<boolean> {
-        const result = Student.findByIdAndDelete(id);
+        const result = await Student.findByIdAndDelete(id);
         return result !== null;
     }
 }

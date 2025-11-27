@@ -18,7 +18,7 @@ export class StudentMongoRepository {
     }
     ;
     async delete(id) {
-        const result = Student.findByIdAndDelete(id);
+        const result = await Student.findByIdAndDelete(id);
         return result !== null;
     }
 }
