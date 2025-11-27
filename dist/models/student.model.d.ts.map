@@ -1,0 +1,1 @@
+{"version":3,"file":"student.model.d.ts","sourceRoot":"","sources":["../../src/models/student.model.ts"],"names":[],"mappings":"AAAA,OAAO,QAAQ,MAAO,UAAU,CAAC;AACjC,OAAO,EAAS,KAAK,QAAQ,EAAC,MAAM,UAAU,CAAC;AAE/C,MAAM,WAAW,cAAe,SAAQ,QAAQ;IAC5C,IAAI,EAAC,MAAM,CAAC;IACZ,GAAG,EAAC,MAAM,CAAC;IACX,KAAK,EAAC,MAAM,CAAA;CACf;AAiBD,eAAO,MAAM,OAAO;;;;uBAA0D,CAAC"}
