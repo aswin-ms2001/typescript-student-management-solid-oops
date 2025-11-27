@@ -1,13 +1,12 @@
-import express from "express";
-import dotenv from "dotenv";
+import express, {type Express} from "express";
+import type { IDatabase } from "./services/db/IDatabase.js";
 
-dotenv.config();
+export function createApp(database:IDatabase): Express{
+    const app = express();
+    app.use(express.json())
 
-const app = express();
-app.use(express.json());
+    database.connect();
 
-const PORT = process.env.PORT || 3000;
+    return app
+}
 
-app.listen(PORT,()=>{
-    console.log(`Server started runnig at Port: ${PORT}`)
-})

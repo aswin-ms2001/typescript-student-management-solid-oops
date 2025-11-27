@@ -1,10 +1,8 @@
-import express from "express";
-import dotenv from "dotenv";
-dotenv.config();
-const app = express();
-app.use(express.json());
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-    console.log(`Server started runnig at Port: ${PORT}`);
-});
+import express, {} from "express";
+export function createApp(database) {
+    const app = express();
+    app.use(express.json());
+    database.connect();
+    return app;
+}
 //# sourceMappingURL=app.js.map
