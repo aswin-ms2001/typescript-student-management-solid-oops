@@ -64,7 +64,8 @@ export class StudentController{
             }
             res.status(200).json({ message: "Student updated", student });
         }catch(err){
-            
+            console.log(err)
+            res.status(500).json({ error: "Failed to Update Student" });
         }
     };
 
